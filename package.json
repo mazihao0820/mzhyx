@@ -4,7 +4,8 @@
   "private": true,
   "description": "A single-file pixel arcade landing page.",
   "scripts": {
-    "start": "python -m http.server 8080 --bind 127.0.0.1"
+    "start": "python -m http.server 8080 --bind 127.0.0.1",
+    "build": "echo \"No build step required\""
   },
   "keywords": [
     "pixel",
